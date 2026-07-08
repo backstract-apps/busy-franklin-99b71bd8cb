@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: busy-franklin-99b71bd8cb-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: busy-franklin-99b71bd8cb
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
